@@ -1,11 +1,13 @@
 import { ScrollReveals } from "@/components/scroll-reveals";
 import "./globals.css";
+import "./design.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <link rel="icon" href="/mark.svg" />
         {/* Prepare scroll reveals before first paint, with a fallback if hydration fails. */}
         <script
           dangerouslySetInnerHTML={{

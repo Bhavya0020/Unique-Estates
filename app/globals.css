@@ -1306,13 +1306,6 @@ section:has(.dc) {
 .dc .fab {
   box-shadow: 0 10px 26px oklch(0.18 0.03 255 / 0.3);
 }
-.dc .ux-hero {
-  position: relative;
-  background: var(--emerald-deep);
-  color: var(--cream);
-  padding-top: 84px;
-  overflow: hidden;
-}
 .dc .ux-office img {
   width: 100%;
   aspect-ratio: 16/10;
@@ -1365,18 +1358,6 @@ section:has(.dc) {
 .dc .lead {
   font-weight: 300;
 }
-.dc .lx-grid {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  min-height: min(90vh, 840px);
-}
-.dc .lx-txt {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: clamp(40px, 7vw, 96px) clamp(20px, 5vw, 80px) clamp(40px, 6vw, 80px)
-    max(20px, calc((100vw - 1240px) / 2));
-}
 .dc .lx-kick {
   display: inline-flex;
   align-items: center;
@@ -1391,65 +1372,6 @@ section:has(.dc) {
   width: 46px;
   height: 1px;
   background: var(--gold);
-}
-.dc .ux-hero h1 {
-  font-size: clamp(3rem, 6.2vw, 5.6rem);
-  font-weight: 400;
-  margin-top: 26px;
-  line-height: 1;
-}
-.dc .ux-hero .lead {
-  max-width: 44ch;
-  margin-top: 28px;
-  opacity: 0.8;
-}
-.dc .lx-img {
-  position: relative;
-  min-height: 440px;
-  margin: clamp(24px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(24px, 4vw, 56px) 0;
-}
-.dc .lx-img img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.dc .lx-img::after {
-  content: "";
-  position: absolute;
-  inset: 16px;
-  border: 1px solid oklch(0.975 0.008 85 / 0.55);
-  pointer-events: none;
-}
-.dc .lx-rate {
-  position: absolute;
-  z-index: 2;
-  left: -28px;
-  bottom: 44px;
-  background: var(--cream);
-  color: var(--ink);
-  padding: 18px 24px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  box-shadow: 0 24px 50px oklch(0.18 0.03 255 / 0.35);
-}
-.dc .lx-rate b {
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: 2.6rem;
-  line-height: 1;
-}
-.dc .lx-rate span {
-  font-size: 0.78rem;
-  line-height: 1.45;
-}
-.dc .lx-rate i {
-  display: block;
-  font-style: normal;
-  color: var(--gold-deep);
-  letter-spacing: 0.18em;
 }
 .dc .lx-bar {
   display: grid;
@@ -1677,21 +1599,6 @@ section:has(.dc) {
   margin-top: 12px;
 }
 @media (max-width: 900px) {
-  .dc .lx-grid {
-    grid-template-columns: 1fr;
-    min-height: 0;
-  }
-  .dc .lx-txt {
-    padding: 48px 20px 40px;
-  }
-  .dc .lx-img {
-    min-height: 360px;
-    margin: 0 20px 40px;
-  }
-  .dc .lx-rate {
-    left: -8px;
-    bottom: 24px;
-  }
   .dc .lx-bar {
     grid-template-columns: 1fr 1fr;
   }
@@ -1730,12 +1637,6 @@ section:has(.dc) {
 @media (max-width: 440px) {
   .dc .lx-row .n {
     font-size: 1.8rem;
-  }
-  .dc .lx-rate {
-    padding: 12px 16px;
-  }
-  .dc .lx-rate b {
-    font-size: 2rem;
   }
   .dc .lx-mosaic figcaption {
     left: 14px;
