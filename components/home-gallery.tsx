@@ -1,5 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 const rooms = [
   ["living", "Sunlit living room with recessed lighting"],
@@ -9,6 +10,7 @@ const rooms = [
 ];
 export function HomeGallery({ children }: { children: React.ReactNode }) {
   const [active, setActive] = useState(0);
+  const reduced = useReducedMotion();
   const touch = useRef<[number, number] | null>(null);
   function move(delta: number) {
     setActive((i) => (i + delta + rooms.length) % rooms.length);
@@ -33,7 +35,10 @@ export function HomeGallery({ children }: { children: React.ReactNode }) {
       }}
     >
       {rooms.map(([name, alt], i) => (
-        <img
+        <motion.img
+          initial={false}
+          animate={{ scale: reduced || active !== i ? 1 : 1.045 }}
+          transition={{ duration: reduced ? 0 : 6, ease: "easeOut" }}
           key={name}
           className="scene"
           data-active={active === i}
@@ -43,15 +48,46 @@ export function HomeGallery({ children }: { children: React.ReactNode }) {
           fetchPriority={i === 0 ? "high" : "low"}
         />
       ))}
+      <svg
+        className="hero-lines"
+        aria-hidden="true"
+        viewBox="0 0 400 340"
+        fill="none"
+        stroke="currentColor"
+      >
+        {Array.from({ length: 12 }, (_, i) => (
+          <motion.path
+            key={i}
+            vectorEffect="non-scaling-stroke"
+            strokeWidth={i % 4 === 0 ? 1.45 : 0.75}
+            d={`M${12 + i * 14} 340 V${296 + i * 5} L${260 + i * 14} ${110 + i * 5} V0`}
+            initial={{ pathLength: 0 }}
+            animate={{ pathLength: 1 }}
+            transition={{
+              duration: reduced ? 0 : 1.45,
+              delay: reduced ? 0 : i * 0.045,
+              ease: "easeInOut",
+            }}
+          />
+        ))}
+      </svg>
       <div className="wrap showcase-content">
         {children}
         <div className="gallery-controls">
-          <button aria-label="Previous interior" onClick={() => move(-1)}>
+          <motion.button
+            whileTap={reduced ? undefined : { scale: 0.9 }}
+            aria-label="Previous interior"
+            onClick={() => move(-1)}
+          >
             <ArrowLeft size={19} />
-          </button>
-          <button aria-label="Next interior" onClick={() => move(1)}>
+          </motion.button>
+          <motion.button
+            whileTap={reduced ? undefined : { scale: 0.9 }}
+            aria-label="Next interior"
+            onClick={() => move(1)}
+          >
             <ArrowRight size={19} />
-          </button>
+          </motion.button>
           <span aria-live="polite">
             <span className="slide-label">0{active + 1}</span>
             <span className="track">

@@ -1102,11 +1102,6 @@ body {
 /* scroll reveal: content stays visible if JS never runs */
 .js .rv {
   opacity: 0;
-  transform: translateY(26px);
-  transition:
-    opacity 0.9s var(--ease),
-    transform 0.9s var(--ease);
-  transition-delay: var(--d, 0ms);
 }
 .js .rv.in {
   opacity: 1;

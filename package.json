@@ -17,6 +17,7 @@
     "@types/react-dom": "^19.3.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "framer-motion": "^15.0.3",
     "lucide-react": "^1.92.0",
     "next": "^16.5.1",
     "playwright": "^1.66.0",

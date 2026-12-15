@@ -359,3 +359,80 @@
     font-size: clamp(1.4rem, 4svh, 2.2rem);
   }
 }
+
+/* Each band uses a single tinted lattice, fading toward the copy. */
+.dc :is(.section:not(.cta), .foot, .lx-bar, .pagehead, .menu) {
+  --pattern-color: #ecc689;
+}
+.dc :is(.section:not(.cta), .foot, .lx-bar) {
+  position: relative;
+  isolation: isolate;
+}
+.dc .section.on-light {
+  --pattern-color: #97662b;
+}
+.dc :is(.section:not(.cta), .foot, .lx-bar, .pagehead)::before,
+.dc .nav.open .menu::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: var(--pattern-color);
+  mask: url(/lattice.svg) 50% 0 / 112px auto repeat;
+  opacity: 0.16;
+  clip-path: inset(0);
+}
+.dc .section:not(.cta)::before,
+.dc .foot::before {
+  background: linear-gradient(
+    105deg,
+    var(--pattern-color),
+    transparent 32%,
+    transparent 68%,
+    var(--pattern-color)
+  );
+}
+.dc .lx-bar::before {
+  opacity: 0.09;
+  mask-size: 72px auto;
+}
+.dc .pagehead::before {
+  z-index: 1;
+  background: linear-gradient(90deg, transparent 40%, var(--pattern-color));
+  opacity: 0.32;
+}
+.dc .pagehead .wrap {
+  z-index: 2;
+}
+.dc .nav.open .menu::before {
+  background: linear-gradient(
+    125deg,
+    var(--pattern-color),
+    transparent 45%,
+    transparent 65%,
+    var(--pattern-color)
+  );
+}
+.hero-lines {
+  pointer-events: none;
+  position: absolute;
+  width: clamp(300px, 35vw, 650px);
+  right: 0;
+  bottom: 0;
+  color: #ffda99;
+  opacity: 0.58;
+  mask-image: radial-gradient(ellipse at bottom right,black 16%, transparent 77%);
+}
+@media (max-width: 760px) {
+  .hero-lines {
+    top: 72px;
+    bottom: auto;
+    width: min(54vw, 240px);
+    transform: scaleY(-1);
+    opacity: 0.52;
+  }
+  .dc :is(.section:not(.cta), .foot, .pagehead)::before {
+    mask-size: 78px auto;
+  }
+}

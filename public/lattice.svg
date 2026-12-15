@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128">
+  <defs>
+    <path id="bay" d="M0 0 48 36V92L0 128 -48 92V36ZM0 10 40 40V88L0 118 -40 88V40ZM0 20 32 44V84L0 108 -32 84V44ZM0 20V108M-32 44 0 68 32 44M-32 84 0 60 32 84"/>
+  </defs>
+  <g fill="none" stroke="#000" stroke-width=".9">
+    <use href="#bay"/><use href="#bay" x="96"/>
+  </g>
+</svg>
