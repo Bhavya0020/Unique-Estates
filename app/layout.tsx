@@ -1,10 +1,23 @@
+import { ScrollReveals } from "@/components/scroll-reveals";
 import "./globals.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Prepare scroll reveals before first paint, with a fallback if hydration fails. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+          if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const root = document.documentElement;
+            root.classList.add('js');
+            window.revealFallback = setTimeout(() => root.classList.remove('js'), 6000);
+          }
+        `,
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
@@ -21,6 +34,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <Header />
           <main>{children}</main>
           <Footer />
+          <ScrollReveals />
         </div>
       </body>
     </html>

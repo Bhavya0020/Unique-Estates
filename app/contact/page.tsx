@@ -57,6 +57,8 @@ export default function Page() {
             <figure className="rv">
               <img
                 src="/img/office.jpg"
+                width={1220}
+                height={650}
                 alt="The Unique Estates office"
                 loading="lazy"
               />
