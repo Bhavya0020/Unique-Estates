@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { Phone, MessageCircle, MapPin, ArrowUpRight } from "lucide-react";
 import { Enquiry } from "@/components/enquiry";
 import { PageHeading } from "@/components/page-heading";
 export const metadata = {
@@ -18,29 +18,47 @@ export default function Page() {
       </PageHeading>
       <section className="section on-light">
         <div className="wrap contact">
-          <div className="cinfo rv">
-            <div>
-              <h3>Call us</h3>
-              <a href="tel:+919654137185">96541 37185</a>
+          <section className="cinfo rv" aria-label="Contact details">
+            <div className="contact-person">
+              <h2>Speak with Siddharth</h2>
+              <a className="contact-number" href="tel:+919654137185">
+                +91 96541 37185
+              </a>
+              <div className="contact-actions">
+                <a href="tel:+919654137185">
+                  <Phone size={17} />
+                  Call us
+                </a>
+                <a
+                  href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <MessageCircle size={19} />
+                  WhatsApp
+                </a>
+              </div>
             </div>
-            <div>
-              <h3>WhatsApp</h3>
+            <div className="contact-office">
+              <h2>Visit our office</h2>
+              <address>
+                Shop No. 1, E/199, C-4, Janakpuri
+                <br />
+                Opposite Janak Nursing Home
+                <br />
+                New Delhi, Delhi 110058
+              </address>
               <a
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                href="https://www.google.com/maps/dir/?api=1&destination=Unique%20Estates%2C%20Shop%20No-1%2C%20E%2F199%2C%20C-4%2C%20Janakpuri%2C%20opposite%20Janak%20Nursing%20Home%2C%20New%20Delhi%2C%20Delhi%20110058"
                 target="_blank"
                 rel="noopener"
               >
-                +91 96541 37185
+                <MapPin size={17} />
+                Get directions
+                <ArrowUpRight size={16} />
               </a>
             </div>
-            <div>
-              <h3>Visit us</h3>
-              <p>
-                Shop No-1, E/199, C-4, Janakpuri, opposite Janak Nursing Home,
-                New Delhi, Delhi 110058
-              </p>
-            </div>
-          </div>
+          </section>
           <Enquiry />
         </div>
       </section>

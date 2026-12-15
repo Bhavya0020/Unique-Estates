@@ -883,22 +883,85 @@ body {
   grid-template-columns: 1fr 1.1fr;
   gap: clamp(36px, 6vw, 80px);
 }
-.cinfo {
+.dc .cinfo {
+  align-self: start;
+  padding: clamp(22px, 3vw, 44px);
+  border: 1px solid #93683235;
+  background: #fffdf9;
+  border-radius: 6px;
+  color: var(--emerald-deep);
+}
+.dc .cinfo h2 {
+  font-size: clamp(1.7rem, 2.65vw, 2.25rem);
+  line-height: 1.13;
+}
+.contact-number {
+  display: inline-block;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  margin-block: 12px 20px;
+  font-weight: 400;
+}
+.contact-actions {
   display: grid;
-  gap: 26px;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 10px;
 }
-.cinfo h3 {
-  font-family: var(--sans);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+.contact-actions a,
+.contact-office a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  font-weight: 500;
+  font-size: 0.96rem;
+}
+.contact-actions a {
+  border-radius: 4px;
+  border: 1px solid var(--emerald);
+  transition: background 0.2s;
+}
+.contact-actions a:first-child:hover {
+  background: var(--sand);
+}
+.dc .contact-actions a:last-child {
+  color: white;
+  background: var(--emerald);
+}
+.dc .contact-actions a:last-child:hover {
+  background: var(--emerald-mid);
+}
+.contact-office {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(24px, 2.6vw, 38px);
+  margin-top: clamp(24px, 2.6vw, 38px);
+}
+.contact-office address {
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 14px 0 4px;
+}
+.dc .contact-office a {
   color: var(--gold-deep);
-  margin-bottom: 6px;
 }
-.cinfo p,
-.cinfo a {
-  font-size: 1.04rem;
+.contact-office a:hover,
+.contact-number:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 420px) {
+  .dc .cinfo {
+    padding: 20px 16px 12px;
+  }
+  .contact-actions a {
+    font-size: 0.9rem;
+    gap: 6px;
+  }
+  .contact-office address {
+    font-size: 0.96rem;
+  }
 }
 .socials {
   display: flex;
