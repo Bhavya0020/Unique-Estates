@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
-const slideDuration = 6000;
+const slideDuration = 5000;
 const rooms = [
   ["living", "Sunlit living room with recessed lighting"],
   ["lounge", "Lounge with a neutral sofa and abstract art"],
@@ -51,9 +51,10 @@ export function HomeGallery({ children }: { children: React.ReactNode }) {
       {rooms.map(([name, alt], i) => (
         <motion.img
           initial={false}
-          animate={{ scale: reduced || active !== i ? 1 : 1.045 }}
+          animate={{ scale: reduced || active !== i ? 1 : 1.035 }}
           transition={{
-            duration: reduced ? 0 : slideDuration / 1000,
+            duration: reduced || active !== i ? 0 : slideDuration / 1000,
+            delay: reduced || active === i ? 0 : 1.1,
             ease: "easeOut",
           }}
           key={name}

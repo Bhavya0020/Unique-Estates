@@ -64,9 +64,15 @@
   object-fit: cover;
   z-index: -2;
   opacity: 0;
-  transition: opacity 0.75s ease;
+}
+/* Hold the outgoing photo under the incoming one until the fade finishes. */
+.dc .scene {
+  z-index: -3;
+  transition: opacity 0s 1.1s;
 }
 .scene[data-active="true"] {
+  z-index: -2;
+  transition: opacity 1.1s cubic-bezier(0.4, 0, 0.2, 1);
   opacity: 1;
 }
 .showcase:after {
