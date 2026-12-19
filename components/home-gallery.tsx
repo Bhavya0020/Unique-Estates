@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
-const slideDuration = 5000;
+const slideDuration = 3000;
 const rooms = [
   ["living", "Sunlit living room with recessed lighting"],
   ["lounge", "Lounge with a neutral sofa and abstract art"],
