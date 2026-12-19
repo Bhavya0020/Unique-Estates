@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 export function Header() {
   const path = usePathname();
@@ -26,7 +27,14 @@ export function Header() {
     >
       <div className="wrap nav-in">
         <a className="brand" href="/" aria-label="Unique Estates home">
-          <span className="logo"></span>
+          <Image
+            className="logo"
+            src="/emblem.png"
+            width={96}
+            height={96}
+            alt=""
+            loading="eager"
+          />
           <span>
             <b>Unique Estates</b>
             <small>Janakpuri, New Delhi</small>

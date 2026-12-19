@@ -7,7 +7,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="icon" href="/mark.svg" />
         {/* Prepare scroll reveals before first paint, with a fallback if hydration fails. */}
         <script
           dangerouslySetInnerHTML={{

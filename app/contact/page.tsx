@@ -20,7 +20,7 @@ export default function Page() {
         <div className="wrap contact">
           <section className="cinfo rv" aria-label="Contact details">
             <div className="contact-person">
-              <h2>Speak with Siddharth</h2>
+              <h2>Get in touch</h2>
               <a className="contact-number" href="tel:+919654137185">
                 +91 96541 37185
               </a>
@@ -30,7 +30,7 @@ export default function Page() {
                   Call us
                 </a>
                 <a
-                  href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                  href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                   target="_blank"
                   rel="noopener"
                 >

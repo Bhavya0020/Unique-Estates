@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 export function Footer() {
   return (
@@ -7,7 +8,13 @@ export function Footer() {
           <div className="foot-grid">
             <div>
               <a className="brand" href="/">
-                <span className="logo"></span>
+                <Image
+                  className="logo"
+                  src="/emblem.png"
+                  width={96}
+                  height={96}
+                  alt=""
+                />
                 <span>
                   <b>Unique Estates</b>
                   <small>Janakpuri, New Delhi</small>
@@ -49,7 +56,7 @@ export function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                    href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                     target="_blank"
                     rel="noopener"
                   >
@@ -75,7 +82,7 @@ export function Footer() {
       </footer>
       <a
         className="fab"
-        href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+        href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
         target="_blank"
         rel="noopener"
         aria-label="Chat on WhatsApp"

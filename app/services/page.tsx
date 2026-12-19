@@ -35,7 +35,7 @@ export default function Page() {
               </p>
               <a
                 className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                 target="_blank"
                 rel="noopener"
               >
@@ -51,7 +51,7 @@ export default function Page() {
               </p>
               <a
                 className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                 target="_blank"
                 rel="noopener"
               >
@@ -67,7 +67,7 @@ export default function Page() {
               </p>
               <a
                 className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                 target="_blank"
                 rel="noopener"
               >
@@ -80,7 +80,7 @@ export default function Page() {
               <p>Put your property in front of serious buyers in West Delhi.</p>
               <a
                 className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                 target="_blank"
                 rel="noopener"
               >
@@ -96,7 +96,7 @@ export default function Page() {
               </p>
               <a
                 className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                 target="_blank"
                 rel="noopener"
               >
@@ -124,7 +124,7 @@ export default function Page() {
           <div className="btns">
             <Button asChild variant="default">
               <a
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20talk%20to%20Siddharth%20about%20a%20property."
+                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
                 target="_blank"
                 rel="noopener"
               >

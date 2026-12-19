@@ -9,11 +9,11 @@
 }
 .dc .logo {
   display: block;
-  background: url(/mark.svg) center/contain no-repeat;
+  background: transparent;
   border: 0;
   border-radius: 0;
-  width: 39px;
-  height: 44px;
+  width: 64px;
+  height: 64px;
 }
 .nav {
   border-bottom: 1px solid #ffffff30;
@@ -190,8 +190,8 @@
     height: 72px;
   }
   .dc .logo {
-    width: 30px;
-    height: 36px;
+    width: 52px;
+    height: 52px;
   }
   .brand {
     gap: 9px;
@@ -422,7 +422,11 @@
   bottom: 0;
   color: #ffda99;
   opacity: 0.58;
-  mask-image: radial-gradient(ellipse at bottom right,black 16%, transparent 77%);
+  mask-image: radial-gradient(
+    ellipse at bottom right,
+    black 16%,
+    transparent 77%
+  );
 }
 @media (max-width: 760px) {
   .hero-lines {
@@ -435,4 +439,9 @@
   .dc :is(.section:not(.cta), .foot, .pagehead)::before {
     mask-size: 78px auto;
   }
+}
+
+.dc .foot .logo {
+  width: 76px;
+  height: 76px;
 }
