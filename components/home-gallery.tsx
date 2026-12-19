@@ -1,7 +1,8 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
+const slideDuration = 6000;
 const rooms = [
   ["living", "Sunlit living room with recessed lighting"],
   ["lounge", "Lounge with a neutral sofa and abstract art"],
@@ -11,6 +12,19 @@ const rooms = [
 export function HomeGallery({ children }: { children: React.ReactNode }) {
   const [active, setActive] = useState(0);
   const reduced = useReducedMotion();
+  const [autoplay, setAutoplay] = useState(false);
+  useEffect(() => {
+    setAutoplay(!reduced);
+  }, [reduced]);
+
+  useEffect(() => {
+    if (!autoplay) return;
+    const timer = window.setTimeout(() => {
+      setActive((index) => (index + 1) % rooms.length);
+    }, slideDuration);
+    return () => window.clearTimeout(timer);
+  }, [active, autoplay]);
+
   const touch = useRef<[number, number] | null>(null);
   function move(delta: number) {
     setActive((i) => (i + delta + rooms.length) % rooms.length);
@@ -38,7 +52,10 @@ export function HomeGallery({ children }: { children: React.ReactNode }) {
         <motion.img
           initial={false}
           animate={{ scale: reduced || active !== i ? 1 : 1.045 }}
-          transition={{ duration: reduced ? 0 : 6, ease: "easeOut" }}
+          transition={{
+            duration: reduced ? 0 : slideDuration / 1000,
+            ease: "easeOut",
+          }}
           key={name}
           className="scene"
           data-active={active === i}
@@ -88,7 +105,13 @@ export function HomeGallery({ children }: { children: React.ReactNode }) {
           >
             <ArrowRight size={19} />
           </motion.button>
-          <span aria-live="polite">
+          <button
+            aria-label={autoplay ? "Pause slideshow" : "Play slideshow"}
+            onClick={() => setAutoplay((playing) => !playing)}
+          >
+            {autoplay ? <Pause size={16} /> : <Play size={16} />}
+          </button>
+          <span aria-live={autoplay ? "off" : "polite"}>
             <span className="slide-label">0{active + 1}</span>
             <span className="track">
               <span
