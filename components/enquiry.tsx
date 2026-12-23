@@ -1,4 +1,5 @@
 "use client";
+import { services } from "@/lib/services";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
@@ -10,6 +11,7 @@ export function Enquiry() {
     for (const [field, label] of Object.entries({
       name: "Name",
       need: "Interested in",
+      propertyType: "Property type",
       area: "Preferred location",
       message: "Details",
     })) {
@@ -37,11 +39,17 @@ export function Enquiry() {
       <label className="field">
         <span>Interested in</span>
         <select name="need" required>
-          <option>Rent a home</option>
-          <option>Let out yours</option>
-          <option>Buy a home</option>
-          <option>Sell a property</option>
-          <option>Renovation and interiors</option>
+          {services.map(({ title }) => (
+            <option key={title}>{title}</option>
+          ))}
+        </select>
+      </label>
+      <label className="field">
+        <span>Property type</span>
+        <select name="propertyType" defaultValue="">
+          <option value="">Select property type</option>
+          <option>Residential</option>
+          <option>Commercial</option>
         </select>
       </label>
       <label className="field">

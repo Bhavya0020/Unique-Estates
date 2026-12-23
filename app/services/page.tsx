@@ -1,9 +1,10 @@
+import { services, enquiryLink } from "@/lib/services";
 import { Button } from "@/components/ui/button";
 import { PageHeading } from "@/components/page-heading";
 export const metadata = {
   title: "Services | Unique Estates, Janakpuri",
   description:
-    "Renting, letting, buying and selling property in Janakpuri and West Delhi.",
+    "Rent, let, buy or sell residential and commercial property in West Delhi. Explore renovations and builder collaborations.",
 };
 export default function Page() {
   return (
@@ -22,87 +23,26 @@ export default function Page() {
           <div className="head rv">
             <div className="eyebrow">Core services</div>
             <h2>
-              Rent, let, buy, <em>sell</em>
+              Residential &amp; <em>commercial property</em>
             </h2>
           </div>
           <div className="svc-grid rv">
-            <article className="svc">
-              <span className="num">01</span>
-              <h3>Rent a home</h3>
-              <p>
-                Flats and floors on rent in Janakpuri and around. Share your
-                budget and we line up visits.
-              </p>
-              <a
-                className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
-                target="_blank"
-                rel="noopener"
-              >
-                Enquire
-              </a>
-            </article>
-            <article className="svc">
-              <span className="num">02</span>
-              <h3>Let out yours</h3>
-              <p>
-                Find a reliable tenant and get the agreement done, even when you
-                are out of town.
-              </p>
-              <a
-                className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
-                target="_blank"
-                rel="noopener"
-              >
-                Enquire
-              </a>
-            </article>
-            <article className="svc">
-              <span className="num">03</span>
-              <h3>Buy a home</h3>
-              <p>
-                A home that fits your family and your budget, with help through
-                every step.
-              </p>
-              <a
-                className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
-                target="_blank"
-                rel="noopener"
-              >
-                Enquire
-              </a>
-            </article>
-            <article className="svc">
-              <span className="num">04</span>
-              <h3>Sell a property</h3>
-              <p>Put your property in front of serious buyers in West Delhi.</p>
-              <a
-                className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
-                target="_blank"
-                rel="noopener"
-              >
-                Enquire
-              </a>
-            </article>
-            <article className="svc">
-              <span className="num">05</span>
-              <h3>Renovation and interiors</h3>
-              <p>
-                Renovation and interior work for your home, as offered at our
-                office.
-              </p>
-              <a
-                className="link"
-                href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20enquire%20about%20a%20property."
-                target="_blank"
-                rel="noopener"
-              >
-                Enquire
-              </a>
-            </article>
+            {services.map((service, index) => (
+              <article className="svc" key={service.title}>
+                <span className="num">0{index + 1}</span>
+                <h3>{service.title}</h3>
+                <p>{service.description}</p>
+                <a
+                  className="link"
+                  href={enquiryLink(service)}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label={`Enquire about ${service.title}`}
+                >
+                  Enquire
+                </a>
+              </article>
+            ))}
           </div>
         </div>
       </section>

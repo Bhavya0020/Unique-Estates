@@ -12,7 +12,7 @@ export default function Page() {
       <PageHeading>
         <div className="eyebrow">Contact</div>
         <h1>
-          Let's talk about <em>your next home</em>
+          Let's talk about <em>your property</em>
         </h1>
         <p>Call, WhatsApp or visit our office in Janakpuri.</p>
       </PageHeading>

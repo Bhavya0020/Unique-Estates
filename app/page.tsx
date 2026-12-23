@@ -1,20 +1,21 @@
+import { services, enquiryLink } from "@/lib/services";
 import { HomeGallery } from "@/components/home-gallery";
 import { Button } from "@/components/ui/button";
 export const metadata = {
-  title: "Unique Estates | Homes to Rent, Buy & Sell in Janakpuri",
+  title: "Unique Estates | Residential & Commercial Property in Janakpuri",
   description:
-    "Rent, buy or sell a home in Janakpuri and West Delhi with Unique Estates. Rated 5.0 from 42 Google reviews.",
+    "Rent, let, buy or sell residential and commercial property in Janakpuri and West Delhi with Unique Estates. Rated 5.0 from 42 Google reviews.",
 };
 function Hero() {
   return (
     <HomeGallery>
       <div className="lx-kick">Janakpuri &amp; West Delhi</div>
       <h1>
-        Homes in Janakpuri,<em>found with care.</em>
+        Spaces to live,<em>places to work.</em>
       </h1>
       <p className="lead">
-        Looking to rent, buy or sell in West Delhi? We’ll guide you from the
-        first viewing to the signed agreement.
+        Rent, let, buy or sell residential and commercial property in Janakpuri
+        and across West Delhi.
       </p>
       <div className="btns">
         <Button asChild variant="default">
@@ -64,9 +65,9 @@ function Highlights() {
       </div>
       <div>
         <b>
-          <em>Rent, Let, Buy</em>
+          {services.length}
         </b>
-        <small>Under one roof</small>
+        <small>Property services</small>
       </div>
     </section>
   );
@@ -82,98 +83,25 @@ function Services() {
           </h2>
         </div>
         <div className="lx-rows rv">
-          <a
-            className="lx-row"
-            href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'm%20looking%20for%20a%20home%20on%20rent."
-            target="_blank"
-            rel="noopener"
-          >
-            <span className="n">01</span>
-            <h3>Rent a home</h3>
-            <p>
-              Flats and floors on rent in Janakpuri and around. Share your
-              budget and we line up visits.
-            </p>
-            <span className="go">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a16 16 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z" />
-              </svg>
-              Ask on WhatsApp
-            </span>
-          </a>
-          <a
-            className="lx-row"
-            href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20rent%20out%20my%20property."
-            target="_blank"
-            rel="noopener"
-          >
-            <span className="n">02</span>
-            <h3>Let out yours</h3>
-            <p>
-              Find a reliable tenant and get the agreement done, even when you
-              are out of town.
-            </p>
-            <span className="go">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a16 16 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z" />
-              </svg>
-              Ask on WhatsApp
-            </span>
-          </a>
-          <a
-            className="lx-row"
-            href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'm%20looking%20to%20buy%20a%20home."
-            target="_blank"
-            rel="noopener"
-          >
-            <span className="n">03</span>
-            <h3>Buy a home</h3>
-            <p>
-              A home that fits your family and your budget, with help through
-              every step.
-            </p>
-            <span className="go">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a16 16 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z" />
-              </svg>
-              Ask on WhatsApp
-            </span>
-          </a>
-          <a
-            className="lx-row"
-            href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20sell%20my%20property."
-            target="_blank"
-            rel="noopener"
-          >
-            <span className="n">04</span>
-            <h3>Sell a property</h3>
-            <p>Put your property in front of serious buyers in West Delhi.</p>
-            <span className="go">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a16 16 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z" />
-              </svg>
-              Ask on WhatsApp
-            </span>
-          </a>
-          <a
-            className="lx-row"
-            href="https://wa.me/919654137185?text=Hello%20Unique%20Estates%2C%20I'd%20like%20to%20know%20about%20renovation%20and%20interiors."
-            target="_blank"
-            rel="noopener"
-          >
-            <span className="n">05</span>
-            <h3>Renovation and interiors</h3>
-            <p>
-              Renovation and interior work for your home, as offered at our
-              office.
-            </p>
-            <span className="go">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a16 16 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z" />
-              </svg>
-              Ask on WhatsApp
-            </span>
-          </a>
+          {services.map((service, index) => (
+            <a
+              className="lx-row"
+              key={service.title}
+              href={enquiryLink(service)}
+              target="_blank"
+              rel="noopener"
+            >
+              <span className="n">0{index + 1}</span>
+              <h3>{service.title}</h3>
+              <p>{service.description}</p>
+              <span className="go">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a16 16 0 0 1-1.8-.7c-3.1-1.3-5.1-4.5-5.3-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z" />
+                </svg>
+                Ask on WhatsApp
+              </span>
+            </a>
+          ))}
         </div>
       </div>
     </section>
@@ -234,12 +162,12 @@ function FeaturedHomes() {
     <section className="section on-light">
       <div className="wrap">
         <div className="head center rv">
-          <div className="eyebrow">The homes we deal in</div>
+          <div className="eyebrow">Residential &amp; commercial</div>
           <h2>
-            Space for <em>every stage</em> of life
+            Find your <em>next space</em>
           </h2>
           <p className="lead">
-            Flats and floors for families, couples and working professionals.
+            Explore flats, builder floors, shops and offices in West Delhi.
             WhatsApp us for what is available this week.
           </p>
         </div>
@@ -295,7 +223,7 @@ function Process() {
             </p>
           </li>
           <li>
-            <h3>See homes</h3>
+            <h3>Visit properties</h3>
             <p>We shortlist what fits and take you to see it in person.</p>
           </li>
           <li>

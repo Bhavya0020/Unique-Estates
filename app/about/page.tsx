@@ -3,7 +3,7 @@ import { PageHeading } from "@/components/page-heading";
 export const metadata = {
   title: "About Unique Estates | Janakpuri",
   description:
-    "Unique Estates helps you rent, buy and sell homes in West Delhi from its office in Janakpuri.",
+    "Unique Estates helps you rent, let, buy and sell residential and commercial properties in West Delhi from its office in Janakpuri.",
 };
 export default function Page() {
   return (
@@ -30,14 +30,16 @@ export default function Page() {
               One team, <em>start to finish</em>
             </h2>
             <p className="lead">
-              At Unique Estates you deal with Siddharth. He shows you the homes,
-              keeps in touch along the way, and sees the agreement through.
-              Owners who are away can leave their property in his hands. Call or
-              WhatsApp on 96541 37185, or visit the office in Janakpuri.
+              At Unique Estates you deal with Siddharth. He shows you
+              properties, keeps in touch along the way, and sees the agreement
+              through. Owners who are away can leave their property in his
+              hands. Call or WhatsApp on 96541 37185, or visit the office in
+              Janakpuri.
             </p>
             <ul className="ticks">
               <li>Rated 5.0 from 42 Google reviews</li>
-              <li>Homes to rent, buy and sell</li>
+              <li>Residential and commercial sales and rentals</li>
+              <li>Builder collaborations for residential redevelopment</li>
               <li>Office in Janakpuri</li>
             </ul>
           </div>
@@ -72,7 +74,7 @@ export default function Page() {
         ></div>
         <div className="wrap rv">
           <h2>
-            Let's find the <em>right home</em> for you
+            Let's find the <em>right property</em> for you
           </h2>
           <p className="lead">
             Tell us what you are looking for. We will take it from there.

@@ -21,8 +21,8 @@ export function Footer() {
                 </span>
               </a>
               <p>
-                Homes to rent, buy and sell in Janakpuri and West Delhi, from
-                our office in Janakpuri.
+                Residential and commercial sales, rentals and builder
+                collaborations in Janakpuri and West Delhi.
               </p>
             </div>
             <div>
