@@ -451,3 +451,13 @@
   width: 76px;
   height: 76px;
 }
+
+.dc .lx-bar .lx-actions {
+  display: grid;
+  place-items: center;
+  container-type: inline-size;
+}
+.dc .lx-actions b {
+  font-size: min(12cqi, 2.4rem);
+  white-space: nowrap;
+}

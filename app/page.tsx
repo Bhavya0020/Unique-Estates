@@ -60,14 +60,11 @@ function Highlights() {
         <small>Google reviews</small>
       </div>
       <div>
-        <b>C-4</b>
+        <b>C-4-E</b>
         <small>Our office</small>
       </div>
-      <div>
-        <b>
-          {services.length}
-        </b>
-        <small>Property services</small>
+      <div className="lx-actions">
+        <b>Build · Buy · Sell</b>
       </div>
     </section>
   );
