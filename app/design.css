@@ -461,3 +461,50 @@
   font-size: min(12cqi, 2.4rem);
   white-space: nowrap;
 }
+
+.estate-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  flex: none;
+}
+.estate-brand svg {
+  display: block;
+  width: clamp(46px, 6vw, 64px);
+  height: auto;
+  overflow: hidden;
+}
+.estate-brand span {
+  text-align: center;
+  font: 600 clamp(16px, 1.8vw, 23px)/1.1 var(--serif);
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 0.025em;
+}
+.estate-brand small {
+  display: block;
+  font-size: 0.48em;
+  letter-spacing: 0.59em;
+  padding-left: 0.59em;
+  margin-top: 0.48em;
+  font-weight: 500;
+}
+.foot .estate-brand {
+  flex-direction: column;
+  gap: 7px;
+}
+.foot .estate-brand svg {
+  width: 86px;
+}
+.foot .estate-brand span {
+  font-size: 27px;
+}
+@media (max-width: 520px) {
+  .estate-brand {
+    gap: 8px;
+  }
+  .estate-brand span {
+    font-size: clamp(16px, 4.7vw, 20px);
+  }
+}

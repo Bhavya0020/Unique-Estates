@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Brand } from "./brand";
 import { Button } from "@/components/ui/button";
 export function Footer() {
   return (
@@ -7,19 +7,7 @@ export function Footer() {
         <div className="wrap">
           <div className="foot-grid">
             <div>
-              <a className="brand" href="/">
-                <Image
-                  className="logo"
-                  src="/emblem.png"
-                  width={96}
-                  height={96}
-                  alt=""
-                />
-                <span>
-                  <b>Unique Estates</b>
-                  <small>Janakpuri, New Delhi</small>
-                </span>
-              </a>
+              <Brand stacked />
               <p>
                 Residential and commercial sales, rentals and builder
                 collaborations in Janakpuri and West Delhi.
