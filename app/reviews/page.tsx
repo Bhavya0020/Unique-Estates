@@ -6,12 +6,8 @@ export const metadata = {
   title: "Reviews | Unique Estates, Janakpuri",
   description: "Rated 5.0 from 42 reviews on Google.",
 };
-export default async function Page({
-  searchParams,
-}: {
-  searchParams: Promise<{ preview?: string }>;
-}) {
-  const demo = !reviews.length && (await searchParams).preview === "marquee";
+export default function Page() {
+  const demo = reviews.length === 0;
   const cards = demo
     ? [
         "Renting a home",
@@ -59,10 +55,10 @@ export default async function Page({
           </div>
           {demo && (
             <p style={{ marginTop: 32, fontWeight: 500 }}>
-              Design preview · Sample cards only
+              Sample review cards · See Google for customer reviews.
             </p>
           )}
-          {cards.length > 0 && <ReviewMarquee reviews={cards} />}
+          <ReviewMarquee reviews={cards} />
         </div>
       </section>
 
