@@ -508,3 +508,10 @@
     font-size: clamp(16px, 4.7vw, 20px);
   }
 }
+
+.dc .review-band {
+  padding-block: clamp(30px, 4vw, 60px);
+}
+.review-band .rate {
+  gap: 18px;
+}

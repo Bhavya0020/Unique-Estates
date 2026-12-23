@@ -15,9 +15,9 @@ export default function Page() {
           Our <em>Google reviews</em>
         </h1>
       </PageHeading>
-      <section className="section sand on-light">
+      <section className="section sand on-light review-band">
         <div className="wrap">
-          <div className="rate rv">
+          <div className="rate">
             <div>
               <div className="stars" aria-hidden="true">
                 &#9733;&#9733;&#9733;&#9733;&#9733;

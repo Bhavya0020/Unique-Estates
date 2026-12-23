@@ -5,7 +5,13 @@ import styles from "./review-marquee.module.css";
 
 const pixelsPerSecond = 32;
 
-export type Review = { author: string; text: string; rating: number };
+export type Review = {
+  contributor: string;
+  excerpt?: boolean;
+  author: string;
+  text: string;
+  rating: number;
+};
 export function ReviewMarquee({ reviews }: { reviews: Review[] }) {
   const rail = useRef<HTMLDivElement>(null);
   const [playing, setPlaying] = useState(false);
@@ -88,8 +94,8 @@ export function ReviewMarquee({ reviews }: { reviews: Review[] }) {
       >
         {[0, 1].map((copy) => (
           <div key={copy} aria-hidden={copy === 1} className={styles.group}>
-            {reviews.map(({ author, text, rating }, index) => (
-              <figure key={index} className={styles.card}>
+            {reviews.map(({ author, text, rating, contributor, excerpt }) => (
+              <figure key={contributor} className={styles.card}>
                 <div
                   aria-label={rating + " out of 5 stars"}
                   className={styles.rating}
@@ -98,8 +104,16 @@ export function ReviewMarquee({ reviews }: { reviews: Review[] }) {
                 </div>
                 <blockquote>{text}</blockquote>
                 <figcaption>
-                  <span>{author[0]}</span>
-                  {author}
+                  <span aria-hidden="true">{author[0].toUpperCase()}</span>
+                  <a
+                    href={`https://www.google.com/maps/contrib/${contributor}/reviews?hl=en-IN`}
+                    target="_blank"
+                    rel="noopener"
+                    tabIndex={copy ? -1 : 0}
+                  >
+                    {author}
+                    {excerpt && <small>Review excerpt</small>}
+                  </a>
                 </figcaption>
               </figure>
             ))}

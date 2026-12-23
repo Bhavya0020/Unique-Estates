@@ -53,7 +53,8 @@
   letter-spacing: 0.2em;
 }
 .card blockquote {
-  font: 500 1.4rem/1.35 var(--serif);
+  white-space: pre-line;
+  font: 500 1.23rem/1.38 var(--serif);
   margin: 0;
 }
 .card figcaption {
@@ -80,9 +81,23 @@
     width: 88cqw;
   }
   .card blockquote {
-    font-size: 1.25rem;
+    font-size: 1.1rem;
   }
   .controls {
     justify-content: center;
   }
+}
+
+.card figcaption a {
+  overflow-wrap: anywhere;
+}
+.card figcaption a:hover {
+  text-decoration: underline;
+}
+.card figcaption small {
+  display: block;
+  color: var(--gold-deep);
+}
+.card figcaption span {
+  flex: none;
 }
