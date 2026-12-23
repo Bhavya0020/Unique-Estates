@@ -1,10 +1,29 @@
+import { ReviewMarquee } from "@/components/review-marquee";
+import { reviews } from "@/lib/reviews";
 import { Button } from "@/components/ui/button";
 import { PageHeading } from "@/components/page-heading";
 export const metadata = {
   title: "Reviews | Unique Estates, Janakpuri",
   description: "Rated 5.0 from 42 reviews on Google.",
 };
-export default function Page() {
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ preview?: string }>;
+}) {
+  const demo = !reviews.length && (await searchParams).preview === "marquee";
+  const cards = demo
+    ? [
+        "Renting a home",
+        "Buying a property",
+        "Leasing an office",
+        "Builder collaboration",
+      ].map((topic, i) => ({
+        author: "Sample card 0" + (i + 1),
+        rating: 5,
+        text: topic + " · A verified customer review will appear here.",
+      }))
+    : reviews;
   return (
     <>
       <PageHeading>
@@ -38,7 +57,12 @@ export default function Page() {
               </a>
             </Button>
           </div>
-          <div className="quotes" data-reviews hidden></div>
+          {demo && (
+            <p style={{ marginTop: 32, fontWeight: 500 }}>
+              Design preview · Sample cards only
+            </p>
+          )}
+          {cards.length > 0 && <ReviewMarquee reviews={cards} />}
         </div>
       </section>
 
