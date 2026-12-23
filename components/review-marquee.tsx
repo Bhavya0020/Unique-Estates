@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
 import styles from "./review-marquee.module.css";
 
+const pixelsPerSecond = 32;
+
 export type Review = { author: string; text: string; rating: number };
 export function ReviewMarquee({ reviews }: { reviews: Review[] }) {
   const rail = useRef<HTMLDivElement>(null);
@@ -27,7 +29,7 @@ export function ReviewMarquee({ reviews }: { reviews: Review[] }) {
       position = node.scrollLeft;
     const tick = (now: number) => {
       const span = node.children[0].getBoundingClientRect().width;
-      position += Math.min(now - last, 50) * 0.026;
+      position += (Math.min(now - last, 50) * pixelsPerSecond) / 1000;
       if (span > 0) position %= span;
       node.scrollLeft = position;
       last = now;

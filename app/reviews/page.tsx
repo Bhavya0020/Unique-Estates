@@ -7,25 +7,12 @@ export const metadata = {
   description: "Rated 5.0 from 42 reviews on Google.",
 };
 export default function Page() {
-  const demo = reviews.length === 0;
-  const cards = demo
-    ? [
-        "Renting a home",
-        "Buying a property",
-        "Leasing an office",
-        "Builder collaboration",
-      ].map((topic, i) => ({
-        author: "Sample card 0" + (i + 1),
-        rating: 5,
-        text: topic + " · A verified customer review will appear here.",
-      }))
-    : reviews;
   return (
     <>
       <PageHeading>
         <div className="eyebrow">Reviews</div>
         <h1>
-          In our <em>clients' words</em>
+          Our <em>Google reviews</em>
         </h1>
       </PageHeading>
       <section className="section sand on-light">
@@ -49,16 +36,11 @@ export default function Page() {
                 target="_blank"
                 rel="noopener"
               >
-                See us on Google
+                Read reviews on Google
               </a>
             </Button>
           </div>
-          {demo && (
-            <p style={{ marginTop: 32, fontWeight: 500 }}>
-              Sample review cards · See Google for customer reviews.
-            </p>
-          )}
-          <ReviewMarquee reviews={cards} />
+          {reviews.length > 0 && <ReviewMarquee reviews={reviews} />}
         </div>
       </section>
 
